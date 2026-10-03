@@ -1,52 +1,118 @@
-# Python Projects
+# 🐍 Python Projects
 
-This repository contains the Python projects I built while learning Python.
+## 📖 About This Repository
 
-## About
+This repository contains the Python projects I have built while
+learning and improving my Python programming skills.
 
-I'm using this repository to practice Python programming concepts and improve my problem-solving skills through hands-on projects.
+The purpose of this repository is to document my learning journey
+through practical projects and to apply Python concepts, libraries,
+APIs, web scraping, automation, and data science.
 
-## Projects
+The projects range from beginner-level Python programs to more
+practical projects involving APIs, web scraping, automation, and
+data science.
 
-1. Band Name Generator
-2. Tip Calculator
-3. Treasure Island
-4. Rock Paper Scissors
-5. Password Manager
-6. Hangman
-7. Caesar Cipher
-8. Blind Auction
-9. Calculator
-10. Blackjack
-11. Number Guessing Game
-12. Higher Lower Game
-13. Coffee Machine
-14. Quiz Game
-15. Snake Game
-16. Pong Game
-17. Mail Merge
-18. Indian States Game
-19. NATO phonetic conversion
-20. ISS_overhead
-21. Rain Checker 
-22. Stock News
-23. Pixela coding tracker
-24. Workout tracker
-25. Flight Deal Finder
-26. Periodic Table FlashCard app
-27. 100 Movies Web Scraper
-28. Amazon Price Tracker
-29. Cookie Clicker Bot
-30. Gym Routine Selenium Automation
-31. Data Entry Automation
-32. More projects coming soon...
+---
 
-## Technologies
+## 📂 Repository Structure
 
-* Python
-* Git
-* GitHub
+The projects are organized into different categories based on
+the primary concepts and technologies used in each project.
 
-## Progress
+### 🐍 01-Beginner
 
-This repository will be updated regularly as I continue learning Python and building new projects.
+Fundamental Python projects covering concepts such as:
+
+- Variables and data types
+- Conditional statements
+- Loops
+- Functions
+- Lists and dictionaries
+- Problem solving
+- Object-oriented programming
+
+### 🖥️ 02-GUI
+
+Projects involving graphical user interfaces and interactive
+applications using Python GUI libraries.
+
+### 🔌 03-APIs
+
+Projects that interact with external APIs to retrieve, process,
+and use data from external services.
+
+### 🌐 04-Web-Scraping
+
+Projects involving the extraction and processing of data from
+websites using Python web-scraping tools.
+
+### 🤖 05-Automation
+
+Projects focused on automating repetitive tasks and browser-based
+workflows using Python and Selenium.
+
+### 📊 06-Data-Science
+
+Projects focused on data analysis, visualization, and
+data-driven problem solving using Python and data science
+libraries.
+
+### Repository Overview
+
+```text
+Python-Projects/
+│
+├── 01-Beginner/
+├── 02-GUI/
+├── 03-APIs/
+├── 04-Web-Scraping/
+├── 05-Automation/
+├── 06-Data-Science/
+└── README.md
+```
+
+---
+
+## ⭐ Featured Projects
+
+<!--
+Featured projects will be added here as I build and improve
+more substantial projects.
+-->
+
+---
+
+## 🛠️ Technologies
+
+### Programming Language
+
+- Python
+
+### Libraries & Tools
+
+- Requests
+- BeautifulSoup
+- Selenium
+- Tkinter
+- Turtle
+
+### Concepts & Technologies
+
+- REST APIs
+- JSON
+- Web Scraping
+- Browser Automation
+- SMTP
+- Git
+- GitHub
+
+---
+
+## 🔄 Continuous Development
+
+I will continue adding new projects and improving existing ones
+as I learn new concepts, libraries, tools, and technologies.
+
+The repository will evolve alongside my learning and development
+as I apply new skills to practical projects.
