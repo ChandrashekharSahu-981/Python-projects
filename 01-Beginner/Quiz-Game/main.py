@@ -2,18 +2,7 @@ from question_model import Question
 from data import get_questions
 from quiz_brain import QuizBrain
 
-logo=r'''
-             _   
-            (_)    
-  __ _ _   _ _ ____
- / _` | | | | |_  /
-| (_| | |_| | |/ / 
- \__, |\__,_|_/___|
-    | |            
-    |_| 
-'''
-
-print(logo)
+print("----------Welcome to QUIZ!----------")
 
 no_of_questions = int(input("How many questions do you want? "))
 question_data = get_questions(no_of_questions)
